@@ -3,7 +3,7 @@
 
 
 typedef struct {
-    uint32_t command_id;
+    uint8_t command_id;
 } TC_101;
 
 typedef struct {
