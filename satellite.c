@@ -56,7 +56,8 @@ int main(void) {
     data5.velocity_vector[1] = 8.4;
     data5.velocity_vector[2] = 8.2;
 
-    
+    printf("status_code: %d\n", data5.status_code);
+
     printf("current_altitude: %f\n", data5.current_altitude);
 
     printf("velocity_vector[0]: %f\n", data5.velocity_vector[0]);
@@ -68,6 +69,8 @@ int main(void) {
     data6.status_code = 203;
     data6.payload_id = 2;
     data6.operational_status = 9;
+
+    printf("status_code: %d\n", data6.status_code);
 
     data6.data_measurements[0] = 8.7f;
     data6.data_measurements[1] = 9.9f;
